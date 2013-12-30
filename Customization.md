@@ -1,6 +1,6 @@
 ## Disabling plugins
 
-### MiniBufExpl
+### MiniBufExpl with `g:miniBufExplBuffersNeeded` set
 
 ```vim
 function! s:goyo_before()
