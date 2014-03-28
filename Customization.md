@@ -51,3 +51,21 @@ endfunction
 
 let g:goyo_callbacks = [function('g:goyo_before'), function('g:goyo_after')]
 ```
+
+### ZoomWin
+
+- by [EPNGH](https://github.com/EPNGH)
+
+```vim
+function! g:goyo_before()
+  delcommand ZoomWin
+  delcommand <Plug>ZoomWin
+endfunction
+
+function! g:goyo_after()
+  command! ZoomWin call ZoomWin()
+  command! <Plug>ZoomWin call ZoomWin()
+endfunction
+
+let g:goyo_callbacks = [function('g:goyo_before'), function('g:goyo_after')]
+```
