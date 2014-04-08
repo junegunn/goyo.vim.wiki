@@ -85,3 +85,5 @@ function! Quit()
   quit
 endfunction
 ```
+
+Or you can use `:qa` or `:wqa` instead of `:q` and `:wq`.
