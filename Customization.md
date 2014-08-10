@@ -11,7 +11,7 @@ function! s:goyo_enter()
   endif
 endfunction
 
-function! GoyoAfter()
+function! s:goyo_leave()
   if has('gui_running')
     set nofullscreen
     set background=dark
